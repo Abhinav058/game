@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced Tic Tac Toe</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Advanced Tic Tac Toe</h1>
+
+    <div class="top-bar">
+      <div class="score-card">
+        <h3>Player X</h3>
+        <p id="xScore">0</p>
+      </div>
+
+      <div class="game-info">
+        <h2 id="status">Player X Turn</h2>
+
+        <div class="controls">
+          <button id="restartBtn">Restart Game</button>
+          <button id="resetScoreBtn">Reset Scores</button>
+        </div>
+      </div>
+
+      <div class="score-card">
+        <h3>Player O</h3>
+        <p id="oScore">0</p>
+      </div>
+    </div>
+
+    <div class="mode-selector">
+      <button class="mode active" data-mode="pvp">
+        Player vs Player
+      </button>
+
+      <button class="mode" data-mode="ai">
+        Player vs AI
+      </button>
+    </div>
+
+    <div class="board" id="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <div id="winnerPopup" class="popup hidden">
+      <div class="popup-content">
+        <h2 id="popupText">Player X Wins!</h2>
+        <button id="playAgainBtn">Play Again</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
